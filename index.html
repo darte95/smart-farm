@@ -1,70 +1,94 @@
+
 <!DOCTYPE html>
-<html lang="th">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Smart Farm IoT</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&family=Kanit:wght@600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-  <link rel="stylesheet" href="style.css">
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            color: #333;
+            text-align: center;
+        }
+
+        header {
+            background: #2563eb;
+            color: white;
+            padding: 25px;
+        }
+
+        nav {
+            background: #1e40af;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        main {
+            padding: 60px 20px;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
 </head>
+
 <body>
 
-  <main class="stage" id="stage">
-
-    <header class="title-box">
-      <h1>Smart Farm IoT</h1>
+    <header>
+        <h1>Welcome to My Website</h1>
+        <p>A simple HTML homepage</p>
     </header>
 
-    <section class="sensor s1" data-key="temp">
-      <div class="card">
-        <span class="value" id="value-temp">25</span>
-        <span class="unit">°C</span>
-      </div>
-      <div class="label">อุณหภูมิ</div>
-      <div class="toggle" role="switch" aria-checked="false" aria-label="สวิตช์อุณหภูมิ" tabindex="0">
-        <span class="knob"></span>
-      </div>
-    </section>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
-    <section class="sensor s2" data-key="humidity">
-      <div class="card">
-        <span class="value" id="value-humidity">60</span>
-        <span class="unit">%</span>
-      </div>
-      <div class="label">ความชื้น</div>
-      <div class="toggle" role="switch" aria-checked="false" aria-label="สวิตช์ความชื้น" tabindex="0">
-        <span class="knob"></span>
-      </div>
-    </section>
+    <main id="home">
+        <h2>Hello World!</h2>
+        <p>This is my first simple website using HTML and CSS.</p>
 
-    <section class="sensor s3" data-key="light">
-      <div class="card">
-        <span class="value" id="value-light">100</span>
-        <span class="unit">cd</span>
-      </div>
-      <div class="label">ค่าแสง</div>
-      <div class="toggle" role="switch" aria-checked="false" aria-label="สวิตช์ค่าแสง" tabindex="0">
-        <span class="knob"></span>
-      </div>
-    </section>
+        <button onclick="alert('Hello! Welcome to my website!')">
+            Click Me
+        </button>
+    </main>
 
-    <section class="sensor s4" data-key="water">
-      <div class="card">
-        <span class="value" id="value-water">10</span>
-        <span class="unit">cm.</span>
-      </div>
-      <div class="label">ระดับน้ำ</div>
-      <div class="toggle" role="switch" aria-checked="false" aria-label="สวิตช์ระดับน้ำ" tabindex="0">
-        <span class="knob"></span>
-      </div>
-    </section>
+    <footer id="contact">
+        <p>&copy; 2026 My Website. All rights reserved.</p>
+    </footer>
 
-  </main>
-
-  <script src="script.js"></script>
 </body>
 </html>
